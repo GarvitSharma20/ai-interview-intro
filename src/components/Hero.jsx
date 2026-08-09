@@ -12,6 +12,7 @@ export default function Hero({ onOpenExtensionModal, isIntroComplete }) {
     { name: 'Ashby HQ', tag: 'AI Candidate Copilot' },
     { name: 'Taleo', tag: 'Auto Match Analysis' },
   ];
+  const interviewUrl = 'https://interviewext.vercel.app/';
 
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center pt-32 pb-20 px-4 sm:px-6 lg:px-8 z-10 amphora-grid-bg">
@@ -67,7 +68,9 @@ export default function Hero({ onOpenExtensionModal, isIntroComplete }) {
           className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2"
         >
           <a
-            href="#download"
+            href={interviewUrl}
+            target="_blank"
+            rel="noreferrer"
             className="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-purple-600 via-indigo-600 to-cyan-600 hover:from-purple-500 hover:to-cyan-500 transition-all shadow-xl shadow-purple-950/60 flex items-center justify-center gap-3 hover:scale-[1.02] active:scale-[0.98]"
           >
             <Download className="w-5 h-5" />

@@ -9,7 +9,7 @@ const GithubIcon = ({ className = "w-5 h-5" }) => (
 );
 
 export default function DownloadCTASection() {
-  const downloadUrl = "#download";
+  const downloadUrl = 'https://interviewext.vercel.app/';
 
   return (
     <section id="download" className="relative z-10 py-28 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center space-y-10">
@@ -38,6 +38,8 @@ export default function DownloadCTASection() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <a
               href={downloadUrl}
+              target="_blank"
+              rel="noreferrer"
               className="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-purple-600 via-indigo-600 to-cyan-600 hover:from-purple-500 hover:to-cyan-500 transition-all shadow-xl shadow-purple-950/60 flex items-center justify-center gap-3 hover:scale-[1.02] active:scale-[0.98]"
             >
               <Download className="w-5 h-5" />

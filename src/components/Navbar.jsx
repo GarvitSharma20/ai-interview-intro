@@ -42,6 +42,7 @@ export default function Navbar({ onOpenExtensionModal }) {
     { name: 'Architecture', href: '#architecture', id: 'architecture' },
     { name: 'Interactive Demo', href: '#guided-demo', id: 'guided-demo' },
   ];
+  const interviewUrl = 'https://interviewext.vercel.app/';
 
   return (
     <header
@@ -101,7 +102,9 @@ export default function Navbar({ onOpenExtensionModal }) {
           </button>
 
           <a
-            href="#download"
+            href={interviewUrl}
+            target="_blank"
+            rel="noreferrer"
             className="px-4 py-2 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 transition-all shadow-lg shadow-purple-950/50 flex items-center gap-2"
           >
             <Download className="w-3.5 h-3.5" />
@@ -155,7 +158,9 @@ export default function Navbar({ onOpenExtensionModal }) {
               </button>
 
               <a
-                href="#download"
+                href={interviewUrl}
+                target="_blank"
+                rel="noreferrer"
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full py-2.5 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-bold flex items-center justify-center gap-2"
               >
